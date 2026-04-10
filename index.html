@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Pengurusan Produk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ✅ tambah id -->
+    <h1 id="title">Sistem Pengurusan Produk</h1>
+
+    <form id="productForm">
+        <!-- ❌ id asal: nama → tukar ke namaProduk -->
+        <input type="text" id="namaProduk" placeholder="Nama Produk" required>
+
+        <input type="text" id="kategori" placeholder="Kategori" required>
+
+        <input type="number" id="harga" placeholder="Harga" required>
+
+        <button type="submit">Tambah Produk</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Kategori</th>
+                <th>Harga (RM)</th>
+                <th>Tindakan</th>
+            </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+    </table>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
